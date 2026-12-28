@@ -1,5 +1,0 @@
-path,label,sample_id
-data/raw/natural/fabric001/photo01.webp,natural,natural/fabric001
-data/raw/natural/fabric001/photo02.webp,natural,natural/fabric001
-data/raw/synthetic/fabric002/photo01.webp,synthetic,synthetic/fabric002
-data/raw/blended/fabric003/photo01.webp,blended,blended/fabric003

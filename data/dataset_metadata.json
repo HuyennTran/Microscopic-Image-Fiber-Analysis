@@ -1,0 +1,80 @@
+{
+    "dataset_name": "DIP_Fiber",
+    "version": "1.0",
+    "description": "Textile fiber image classification dataset.",
+    "generated_at": "2026-12-27T14:58:22.066741+00:00",
+    "dataset_statistics": {
+        "total_images": 1634,
+        "original_images": 364,
+        "augmented_images": 1270,
+        "classes": {
+            "Artificial": 567,
+            "Mix": 617,
+            "Natural": 450
+        }
+    },
+    "splitting": {
+        "method": "group_stratified_split",
+        "group_column": "sample_id",
+        "random_state": 42,
+        "target_ratios": {
+            "train": 0.7,
+            "validation": 0.15,
+            "test": 0.15
+        },
+        "splits": {
+            "train": {
+                "original": 254,
+                "augmented": 1270,
+                "total": 1524
+            },
+            "validation": {
+                "original": 55,
+                "augmented": 0,
+                "total": 55
+            },
+            "test": {
+                "original": 55,
+                "augmented": 0,
+                "total": 55
+            }
+        },
+        "augmentation_leakage_prevention": "Augmentation is applied to training images only."
+    },
+    "augmentation": {
+        "applied_to": [
+            "train"
+        ],
+        "experiments": {
+            "A1": "Geometric transformations",
+            "A2": "Brightness and contrast",
+            "A3": "Gamma correction",
+            "A4": "Gaussian noise",
+            "A5": "Combined augmentation"
+        },
+        "generated_images_by_method": {
+            "A1": 254,
+            "A2": 254,
+            "A3": 254,
+            "A4": 254,
+            "A5": 254
+        },
+        "total_generated_images": 1270
+    },
+    "data_integrity": {
+        "raw_images_modified": false,
+        "group_leakage": false,
+        "validation_augmented": false,
+        "test_augmented": false,
+        "sha256_verified": true
+    },
+    "files": {
+        "labels": "reports/dataset_labels.csv",
+        "train_split": "dataset_split/train.csv",
+        "validation_split": "dataset_split/validation.csv",
+        "test_split": "dataset_split/test.csv",
+        "augmentation_manifest": "train/augmentation_manifest.csv",
+        "dataset_manifest": "metadata/dataset_manifest.csv",
+        "dataset_metadata": "metadata/dataset_metadata.json"
+    }
+}
