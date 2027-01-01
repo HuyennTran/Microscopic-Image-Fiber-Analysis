@@ -22,15 +22,38 @@ These are *starting parameters*, not validated best settings.
 
 ## Dataset organization
 
+## Dataset
+
+The dataset contains 364 original PNG images from 65 physical fabric samples.
+
+| Class | Original images |
+|---|---:|
+| Natural | 100 |
+| Artificial | 127 |
+| Mix | 137 |
+| **Total** | **364** |
+
+Dataset structure:
+
 ```text
-data/raw/
-  natural/sample001/*.webp
-  synthetic/sample002/*.webp
-  blended/sample003/*.webp
+data/
+├── raw/
+├── processed/
+│   ├── train/       # 254 originals + 1,270 augmented
+│   ├── validation/  # 55 originals
+│   └── test/        # 55 originals
+└── metadata/
+    ├── dataset_manifest.csv
+    ├── dataset_metadata.json
+    ├── dataset_labels.csv
+    ├── augmentation_manifest.csv
+    ├── train.csv
+    ├── validation.csv
+    └── test.csv
 ```
 
-One `sampleXXX` folder = one independent physical fabric sample.
-See `data/README.md`. Do not infer the fiber class from fabric names like denim.
+The dataset is split by `sample_id` to prevent images from the same physical fabric sample from appearing in different splits.
+
 
 ## Quick start
 
