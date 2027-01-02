@@ -14,20 +14,25 @@ from pathlib import Path
 # CONFIGURATION
 # ============================================================
 
-ROOT = Path(__file__).resolve().parent.parent.parent
+ROOT = Path(__file__).resolve().parents[3]
 DATA_DIR = ROOT / "data"
 
-LABELS_CSV = DATA_DIR / "metadata" / "dataset_labels.csv"
-SPLIT_DIR = DATA_DIR / "dataset_split"
-AUGMENTATION_CSV = DATA_DIR / "processed" / "train" / "augmentation_manifest.csv"
+METADATA_DIR = DATA_DIR / "metadata"
+PROCESSED_DIR = DATA_DIR / "processed"
+
+LABELS_CSV = METADATA_DIR / "dataset_labels.csv"
+
+SPLIT_DIR = METADATA_DIR
+
+AUGMENTATION_CSV = METADATA_DIR / "augmentation_manifest.csv"
 
 SPLIT_DIRS = {
-    "train": DATA_DIR / "processed" / "train",
-    "validation": DATA_DIR / "processed" / "validation",
-    "test": DATA_DIR / "processed" / "test",
+    "train": PROCESSED_DIR / "train",
+    "validation": PROCESSED_DIR / "validation",
+    "test": PROCESSED_DIR / "test",
 }
 
-OUTPUT_DIR = DATA_DIR / "metadata"
+OUTPUT_DIR = METADATA_DIR
 MANIFEST_CSV = OUTPUT_DIR / "dataset_manifest.csv"
 METADATA_JSON = OUTPUT_DIR / "dataset_metadata.json"
 
@@ -41,24 +46,6 @@ SPLIT_ORDER = {
     "validation": 1,
     "test": 2,
 }
-
-MANIFEST_COLUMNS = [
-    "filename",
-    "file_path",
-    "class",
-    "sample_id",
-    "split",
-    "image_type",
-    "source_filename",
-    "source_type",
-    "augmentation_method",
-    "variant",
-    "seed",
-    "augmentation_params",
-    "sha256",
-]
-
-
 # ============================================================
 # CSV AND FILE UTILITIES
 # ============================================================
@@ -502,18 +489,18 @@ def build_metadata(stats: dict) -> dict:
         },
 
         "files": {
-            "labels": "reports/dataset_labels.csv",
-            "train_split": "dataset_split/train.csv",
-            "validation_split": "dataset_split/validation.csv",
-            "test_split": "dataset_split/test.csv",
+            "labels": "data/metadata/dataset_labels.csv",
+            "train_split": "data/metadata/train.csv",
+            "validation_split": "data/metadata/validation.csv",
+            "test_split": "data/metadata/test.csv",
             "augmentation_manifest": (
-                "train/augmentation_manifest.csv"
+                "data/metadata/augmentation_manifest.csv"
             ),
             "dataset_manifest": (
-                "metadata/dataset_manifest.csv"
+                "data/metadata/dataset_manifest.csv"
             ),
             "dataset_metadata": (
-                "metadata/dataset_metadata.json"
+                "data/metadata/dataset_metadata.json"
             ),
         },
     }

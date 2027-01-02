@@ -14,17 +14,18 @@ from PIL import Image, ImageEnhance, ImageOps
 # CONFIGURATION
 # ============================================================
 
-ROOT = Path(__file__).resolve().parent.parent.parent
+ROOT = Path(__file__).resolve().parents[3]
 DATA_DIR = ROOT / "data"
 
 RAW_DIR = DATA_DIR / "raw"
-TRAIN_DIR = DATA_DIR / "processed" / "train"
-SPLIT_DIR = DATA_DIR / "dataset_split"
+PROCESSED_DIR = DATA_DIR / "processed"
+TRAIN_DIR = PROCESSED_DIR / "train"
+METADATA_DIR = DATA_DIR / "metadata"
 
-TRAIN_CSV = SPLIT_DIR / "train.csv"
-LABELS_CSV = DATA_DIR / "metadata" / "dataset_labels.csv"
+TRAIN_CSV = METADATA_DIR / "train.csv"
+LABELS_CSV = METADATA_DIR / "dataset_labels.csv"
 
-MANIFEST_PATH = TRAIN_DIR / "augmentation_manifest.csv"
+MANIFEST_PATH = METADATA_DIR / "augmentation_manifest.csv"
 
 BASE_SEED = 42
 
