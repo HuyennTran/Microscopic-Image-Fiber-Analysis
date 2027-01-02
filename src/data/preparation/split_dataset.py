@@ -11,17 +11,18 @@ from collections import defaultdict
 # CONFIGURATION
 # ============================================================
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
+DATA_DIR = ROOT / "data"
 
 CSV_PATH = ROOT / "reports" / "dataset_labels.csv"
-RAW_DIR = ROOT / "raw"
+RAW_DIR = DATA_DIR / "raw"
 
-SPLIT_DIR = ROOT / "dataset_split"
+SPLIT_DIR = DATA_DIR / "dataset_split"
 
 SPLIT_OUTPUT_DIRS = {
-    "train": ROOT / "train",
-    "validation": ROOT / "validation",
-    "test": ROOT / "test",
+    "train": DATA_DIR / "processed" / "train",
+    "validation": DATA_DIR / "processed" / "validation",
+    "test": DATA_DIR / "processed" / "test",
 }
 
 SPLIT_NAMES = ["train", "validation", "test"]

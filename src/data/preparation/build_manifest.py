@@ -14,19 +14,20 @@ from pathlib import Path
 # CONFIGURATION
 # ============================================================
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
+DATA_DIR = ROOT / "data"
 
 LABELS_CSV = ROOT / "reports" / "dataset_labels.csv"
-SPLIT_DIR = ROOT / "dataset_split"
-AUGMENTATION_CSV = ROOT / "train" / "augmentation_manifest.csv"
+SPLIT_DIR = DATA_DIR / "dataset_split"
+AUGMENTATION_CSV = DATA_DIR / "processed" / "train" / "augmentation_manifest.csv"
 
 SPLIT_DIRS = {
-    "train": ROOT / "train",
-    "validation": ROOT / "validation",
-    "test": ROOT / "test",
+    "train": DATA_DIR / "processed" / "train",
+    "validation": DATA_DIR / "processed" / "validation",
+    "test": DATA_DIR / "processed" / "test",
 }
 
-OUTPUT_DIR = ROOT / "metadata"
+OUTPUT_DIR = DATA_DIR / "metadata"
 MANIFEST_CSV = OUTPUT_DIR / "dataset_manifest.csv"
 METADATA_JSON = OUTPUT_DIR / "dataset_metadata.json"
 

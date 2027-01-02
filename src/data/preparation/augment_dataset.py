@@ -14,11 +14,12 @@ from PIL import Image, ImageEnhance, ImageOps
 # CONFIGURATION
 # ============================================================
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
+DATA_DIR = ROOT / "data"
 
-RAW_DIR = ROOT / "raw"
-TRAIN_DIR = ROOT / "train"
-SPLIT_DIR = ROOT / "dataset_split"
+RAW_DIR = DATA_DIR / "raw"
+TRAIN_DIR = DATA_DIR / "processed" / "train"
+SPLIT_DIR = DATA_DIR / "dataset_split"
 
 TRAIN_CSV = SPLIT_DIR / "train.csv"
 LABELS_CSV = ROOT / "reports" / "dataset_labels.csv"
