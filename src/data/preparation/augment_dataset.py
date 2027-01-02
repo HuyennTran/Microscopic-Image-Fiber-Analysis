@@ -22,7 +22,7 @@ TRAIN_DIR = DATA_DIR / "processed" / "train"
 SPLIT_DIR = DATA_DIR / "dataset_split"
 
 TRAIN_CSV = SPLIT_DIR / "train.csv"
-LABELS_CSV = ROOT / "reports" / "dataset_labels.csv"
+LABELS_CSV = DATA_DIR / "metadata" / "dataset_labels.csv"
 
 MANIFEST_PATH = TRAIN_DIR / "augmentation_manifest.csv"
 

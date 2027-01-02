@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent.parent
 DATA_DIR = ROOT / "data"
 
-LABELS_CSV = ROOT / "reports" / "dataset_labels.csv"
+LABELS_CSV = DATA_DIR / "metadata" / "dataset_labels.csv"
 SPLIT_DIR = DATA_DIR / "dataset_split"
 AUGMENTATION_CSV = DATA_DIR / "processed" / "train" / "augmentation_manifest.csv"
 

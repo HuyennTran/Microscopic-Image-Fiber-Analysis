@@ -14,7 +14,7 @@ from collections import defaultdict
 ROOT = Path(__file__).resolve().parent.parent.parent
 DATA_DIR = ROOT / "data"
 
-CSV_PATH = ROOT / "reports" / "dataset_labels.csv"
+CSV_PATH = DATA_DIR / "metadata" / "dataset_labels.csv"
 RAW_DIR = DATA_DIR / "raw"
 
 SPLIT_DIR = DATA_DIR / "dataset_split"
