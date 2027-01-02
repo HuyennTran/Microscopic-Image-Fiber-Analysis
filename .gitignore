@@ -1,17 +1,21 @@
-```gitignore
 # ==============================
-# Dataset - never upload to Git
+# Dataset
 # ==============================
 
+# Ignore original and processed images
 data/raw/
 data/processed/
 data/augmentation/
-data/dataset_manifest.csv
-data/dataset_metadata.json
-data/dataset_labels.csv
-data/metadata/
 
-# Ignore image files in case they are placed elsewhere
+# Ignore generated dataset manifests
+data/metadata/dataset_manifest.csv
+data/metadata/dataset_metadata.json
+
+# Keep dataset metadata and split CSV files in Git
+!data/metadata/
+!data/metadata/*.csv
+
+# Ignore image files anywhere in the repository
 *.png
 *.jpg
 *.jpeg
@@ -73,4 +77,3 @@ temp/
 *.h5
 *.keras
 checkpoints/
-```

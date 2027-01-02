@@ -1,0 +1,255 @@
+﻿filename,composition,fiber_count,total_percentage,percentage_status,class,image_status,unknown_fibers,sample_id
+CAM1_20260924_172456_55%linen_45%rayon.png,55.0% linen + 45.0% rayon,2,100.0,OK,Mix,Valid,,S040
+CAM1_20260924_173054_55%linen_45%rayon.png,55.0% linen + 45.0% rayon,2,100.0,OK,Mix,Valid,,S040
+CAM1_20260924_173152_55%linen_45%rayon.png,55.0% linen + 45.0% rayon,2,100.0,OK,Mix,Valid,,S040
+CAM1_20260924_173229_55%linen_45%rayon.png,55.0% linen + 45.0% rayon,2,100.0,OK,Mix,Valid,,S040
+CAM1_20260924_173309_55%linen_45%rayon.png,55.0% linen + 45.0% rayon,2,100.0,OK,Mix,Valid,,S040
+CAM1_20260924_173330_55%linen_45%rayon.png,55.0% linen + 45.0% rayon,2,100.0,OK,Mix,Valid,,S040
+CAM1_20261026_102457_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S018
+CAM1_20261026_102640_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S018
+CAM1_20261026_102829_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S018
+CAM1_20261026_103100_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S018
+CAM1_20261026_103231_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S018
+CAM1_20261026_104147_70%acrylic_30%rayon.png,70.0% acrylic + 30.0% rayon,2,100.0,OK,Artificial,Valid,,S019
+CAM1_20261026_104322_70%acrylic_30%rayon.png,70.0% acrylic + 30.0% rayon,2,100.0,OK,Artificial,Valid,,S019
+CAM1_20261026_104408_70%acrylic_30%rayon.png,70.0% acrylic + 30.0% rayon,2,100.0,OK,Artificial,Valid,,S019
+CAM1_20261026_104429_70%acrylic_30%rayon.png,70.0% acrylic + 30.0% rayon,2,100.0,OK,Artificial,Valid,,S019
+CAM1_20261026_104503_70%acrylic_30%rayon.png,70.0% acrylic + 30.0% rayon,2,100.0,OK,Artificial,Valid,,S019
+CAM1_20261116_151452_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S005
+CAM1_20261116_151502_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S005
+CAM1_20261116_151514_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S005
+CAM1_20261116_151538_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S005
+CAM1_20261116_151556_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S005
+CAM1_20261116_151624_linen.png,,0,0.0,Check,Natural,Valid,,S006
+CAM1_20261116_151651_linen.png,,0,0.0,Check,Natural,Valid,,S006
+CAM1_20261116_151705_linen.png,,0,0.0,Check,Natural,Valid,,S006
+CAM1_20261116_151736_linen.png,,0,0.0,Check,Natural,Valid,,S006
+CAM1_20261116_151806_linen.png,,0,0.0,Check,Natural,Valid,,S006
+CAM1_20261116_151834_linen.png,,0,0.0,Check,Natural,Valid,,S006
+CAM1_20261116_151845_linen.png,,0,0.0,Check,Natural,Valid,,S006
+CAM1_20261116_151857_linen.png,,0,0.0,Check,Natural,Valid,,S006
+CAM1_20261116_151936_linen.png,,0,0.0,Check,Natural,Valid,,S006
+CAM1_20261116_152002_linen.png,,0,0.0,Check,Natural,Valid,,S006
+CAM1_20261116_152024_linen.png,,0,0.0,Check,Natural,Valid,,S006
+CAM1_20261116_152043_linen.png,,0,0.0,Check,Natural,Valid,,S006
+CAM1_20261116_152104_linen.png,,0,0.0,Check,Natural,Valid,,S006
+CAM1_20261116_152118_linen.png,,0,0.0,Check,Natural,Valid,,S006
+CAM1_20261116_152137_linen.png,,0,0.0,Check,Natural,Valid,,S006
+CAM1_20261116_152726_97%cotton_3%elastane.png,97.0% cotton + 3.0% elastane,2,100.0,OK,Mix,Valid,,S043
+CAM1_20261116_152840_97%cotton_3%elastane.png,97.0% cotton + 3.0% elastane,2,100.0,OK,Mix,Valid,,S043
+CAM1_20261116_152944_97%cotton_3%elastane.png,97.0% cotton + 3.0% elastane,2,100.0,OK,Mix,Valid,,S043
+CAM1_20261116_153011_97%cotton_3%elastane.png,97.0% cotton + 3.0% elastane,2,100.0,OK,Mix,Valid,,S043
+CAM1_20261116_153022_97%cotton_3%elastane.png,97.0% cotton + 3.0% elastane,2,100.0,OK,Mix,Valid,,S043
+CAM1_20261116_153037_97%cotton_3%elastane.png,97.0% cotton + 3.0% elastane,2,100.0,OK,Mix,Valid,,S043
+CAM1_20261116_153046_97%cotton_3%elastane.png,97.0% cotton + 3.0% elastane,2,100.0,OK,Mix,Valid,,S043
+CAM1_20261116_153105_97%cotton_3%elastane.png,97.0% cotton + 3.0% elastane,2,100.0,OK,Mix,Valid,,S043
+CAM1_20261116_153116_97%cotton_3%elastane.png,97.0% cotton + 3.0% elastane,2,100.0,OK,Mix,Valid,,S043
+CAM1_20261116_153127_97%cotton_3%elastane.png,97.0% cotton + 3.0% elastane,2,100.0,OK,Mix,Valid,,S043
+CAM1_20261116_153232_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S007
+CAM1_20261116_153251_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S007
+CAM1_20261116_153300_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S007
+CAM1_20261116_153313_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S007
+CAM1_20261116_153345_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S007
+CAM1_20261116_153412_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S007
+CAM1_20261116_153435_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S007
+CAM1_20261116_153447_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S007
+CAM1_20261116_153503_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S007
+CAM1_20261116_153537_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S007
+CAM1_20261116_153558_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S007
+CAM1_20261116_153755_synthetic.png,,0,0.0,Check,Artificial,Valid,,S021
+CAM1_20261116_153828_synthetic.png,,0,0.0,Check,Artificial,Valid,,S021
+CAM1_20261116_153848_synthetic.png,,0,0.0,Check,Artificial,Valid,,S021
+CAM1_20261116_153917_synthetic.png,,0,0.0,Check,Artificial,Valid,,S021
+CAM1_20261116_153937_synthetic.png,,0,0.0,Check,Artificial,Valid,,S021
+CAM1_20261116_154111_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S017
+CAM1_20261116_154146_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S017
+CAM1_20261116_154207_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S017
+CAM1_20261116_154224_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S017
+CAM1_20261116_154240_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S017
+CAM1_20261116_154528_97%cotton_3%spandex.png,97.0% cotton + 3.0% spandex,2,100.0,OK,Mix,Valid,,S065
+CAM1_20261116_155120_97%cotton_3%spandex.png,97.0% cotton + 3.0% spandex,2,100.0,OK,Mix,Valid,,S065
+CAM1_20261116_155139_97%cotton_3%spandex.png,97.0% cotton + 3.0% spandex,2,100.0,OK,Mix,Valid,,S065
+CAM1_20261116_155202_97%cotton_3%spandex.png,97.0% cotton + 3.0% spandex,2,100.0,OK,Mix,Valid,,S065
+CAM1_20261116_155230_97%cotton_3%spandex.png,97.0% cotton + 3.0% spandex,2,100.0,OK,Mix,Valid,,S065
+CAM1_20261116_154901_97%cotton_3%spandex.png,97.0% cotton + 3.0% spandex,2,100.0,OK,Mix,Valid,,S044
+CAM1_20261116_154921_97%cotton_3%spandex.png,97.0% cotton + 3.0% spandex,2,100.0,OK,Mix,Valid,,S044
+CAM1_20261116_154941_97%cotton_3%spandex.png,97.0% cotton + 3.0% spandex,2,100.0,OK,Mix,Valid,,S044
+CAM1_20261116_155003_97%cotton_3%spandex.png,97.0% cotton + 3.0% spandex,2,100.0,OK,Mix,Valid,,S044
+CAM1_20261116_155033_97%cotton_3%spandex.png,97.0% cotton + 3.0% spandex,2,100.0,OK,Mix,Valid,,S044
+CAM1_20261116_155339_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S008
+CAM1_20261116_155356_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S008
+CAM1_20261116_155408_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S008
+CAM1_20261116_155438_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S008
+CAM1_20261116_155534_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S008
+CAM1_20261116_155924_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S010
+CAM1_20261116_155944_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S010
+CAM1_20261116_155958_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S010
+CAM1_20261116_160012_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S010
+CAM1_20261116_160105_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S011
+CAM1_20261116_160120_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S011
+CAM1_20261116_160138_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S011
+CAM1_20261116_160208_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S011
+CAM1_20261116_160230_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S011
+CAM1_20261116_160314_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S012
+CAM1_20261116_160328_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S012
+CAM1_20261116_160345_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S012
+CAM1_20261116_160401_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S012
+CAM1_20261116_160414_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S012
+CAM1_20261116_161217_39%cotton_34%polyester_27%rayon.png,39.0% cotton + 34.0% polyester + 27.0% rayon,3,100.0,OK,Mix,Valid,,S046
+CAM1_20261116_161249_39%cotton_34%polyester_27%rayon.png,39.0% cotton + 34.0% polyester + 27.0% rayon,3,100.0,OK,Mix,Valid,,S046
+CAM1_20261116_161317_39%cotton_34%polyester_27%rayon.png,39.0% cotton + 34.0% polyester + 27.0% rayon,3,100.0,OK,Mix,Valid,,S046
+CAM1_20261116_161336_39%cotton_34%polyester_27%rayon.png,39.0% cotton + 34.0% polyester + 27.0% rayon,3,100.0,OK,Mix,Valid,,S046
+CAM1_20261116_161408_39%cotton_34%polyester_27%rayon.png,39.0% cotton + 34.0% polyester + 27.0% rayon,3,100.0,OK,Mix,Valid,,S046
+CAM1_20261116_161530_95%polyester_5%spandex.png,95.0% polyester + 5.0% spandex,2,100.0,OK,Artificial,Valid,,S022
+CAM1_20261116_161626_95%polyester_5%spandex.png,95.0% polyester + 5.0% spandex,2,100.0,OK,Artificial,Valid,,S022
+CAM1_20261116_161647_95%polyester_5%spandex.png,95.0% polyester + 5.0% spandex,2,100.0,OK,Artificial,Valid,,S022
+CAM1_20261116_161708_95%polyester_5%spandex.png,95.0% polyester + 5.0% spandex,2,100.0,OK,Artificial,Valid,,S022
+CAM1_20261116_161723_95%polyester_5%spandex.png,95.0% polyester + 5.0% spandex,2,100.0,OK,Artificial,Valid,,S022
+CAM1_20261116_161736_95%polyester_5%spandex.png,95.0% polyester + 5.0% spandex,2,100.0,OK,Artificial,Valid,,S022
+CAM1_20261116_161827_65%cotton_35%polyester.png,65.0% cotton + 35.0% polyester,2,100.0,OK,Mix,Valid,,S047
+CAM1_20261116_161856_65%cotton_35%polyester.png,65.0% cotton + 35.0% polyester,2,100.0,OK,Mix,Valid,,S047
+CAM1_20261116_161913_65%cotton_35%polyester.png,65.0% cotton + 35.0% polyester,2,100.0,OK,Mix,Valid,,S047
+CAM1_20261116_161937_65%cotton_35%polyester.png,65.0% cotton + 35.0% polyester,2,100.0,OK,Mix,Valid,,S047
+CAM1_20261116_161956_65%cotton_35%polyester.png,65.0% cotton + 35.0% polyester,2,100.0,OK,Mix,Valid,,S047
+CAM1_20261116_162033_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S023
+CAM1_20261116_162105_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S023
+CAM1_20261116_162146_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S023
+CAM1_20261116_162206_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S023
+CAM1_20261116_162234_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S023
+CAM1_20261116_163230_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S051
+CAM1_20261116_163404_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S051
+CAM1_20261116_163859_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S051
+CAM1_20261116_163911_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S051
+CAM1_20261116_163922_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S051
+CAM1_20261116_163932_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S051
+CAM1_20261116_163947_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S051
+CAM1_20261116_163445_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S024
+CAM1_20261116_163458_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S024
+CAM1_20261116_163508_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S024
+CAM1_20261116_163520_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S024
+CAM1_20261116_163554_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S024
+CAM1_20261116_164005_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S026
+CAM1_20261116_164015_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S026
+CAM1_20261116_164023_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S026
+CAM1_20261116_164036_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S026
+CAM1_20261116_164047_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S026
+CAM1_20261116_164349_41%polyester_27%modal_26%cotton_6%spandex.png,41.0% polyester + 27.0% modal + 26.0% cotton + 6.0% spandex,4,100.0,OK,Mix,Valid,,S049
+CAM1_20261116_164400_41%polyester_27%modal_26%cotton_6%spandex.png,41.0% polyester + 27.0% modal + 26.0% cotton + 6.0% spandex,4,100.0,OK,Mix,Valid,,S049
+CAM1_20261116_164652_41%polyester_27%modal_26%cotton_6%spandex.png,41.0% polyester + 27.0% modal + 26.0% cotton + 6.0% spandex,4,100.0,OK,Mix,Valid,,S049
+CAM1_20261116_164718_41%polyester_27%modal_26%cotton_6%spandex.png,41.0% polyester + 27.0% modal + 26.0% cotton + 6.0% spandex,4,100.0,OK,Mix,Valid,,S049
+CAM1_20261116_164814_41%polyester_27%modal_26%cotton_6%spandex.png,41.0% polyester + 27.0% modal + 26.0% cotton + 6.0% spandex,4,100.0,OK,Mix,Valid,,S049
+CAM1_20261126_140904_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S014
+CAM1_20261126_140930_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S014
+CAM1_20261126_140944_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S014
+CAM1_20261126_140957_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S014
+CAM1_20261126_141014_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S014
+CAM1_20261126_141116_88%nylon_12%spandex.png,88.0% nylon + 12.0% spandex,2,100.0,OK,Artificial,Valid,,S027
+CAM1_20261126_141131_88%nylon_12%spandex.png,88.0% nylon + 12.0% spandex,2,100.0,OK,Artificial,Valid,,S027
+CAM1_20261126_141159_88%nylon_12%spandex.png,88.0% nylon + 12.0% spandex,2,100.0,OK,Artificial,Valid,,S027
+CAM1_20261126_141215_88%nylon_12%spandex.png,88.0% nylon + 12.0% spandex,2,100.0,OK,Artificial,Valid,,S027
+CAM1_20261126_141232_88%nylon_12%spandex.png,88.0% nylon + 12.0% spandex,2,100.0,OK,Artificial,Valid,,S027
+CAM1_20261126_141509_70%rayon_30%polyester.png,70.0% rayon + 30.0% polyester,2,100.0,OK,Artificial,Valid,,S028
+CAM1_20261126_141530_70%rayon_30%polyester.png,70.0% rayon + 30.0% polyester,2,100.0,OK,Artificial,Valid,,S028
+CAM1_20261126_141543_70%rayon_30%polyester.png,70.0% rayon + 30.0% polyester,2,100.0,OK,Artificial,Valid,,S028
+CAM1_20261126_141553_70%rayon_30%polyester.png,70.0% rayon + 30.0% polyester,2,100.0,OK,Artificial,Valid,,S028
+CAM1_20261126_141607_70%rayon_30%polyester.png,70.0% rayon + 30.0% polyester,2,100.0,OK,Artificial,Valid,,S028
+CAM1_20261126_141658_20%rayon_80%polyester.png,20.0% rayon + 80.0% polyester,2,100.0,OK,Artificial,Valid,,S029
+CAM1_20261126_141706_20%rayon_80%polyester.png,20.0% rayon + 80.0% polyester,2,100.0,OK,Artificial,Valid,,S029
+CAM1_20261126_141718_20%rayon_80%polyester.png,20.0% rayon + 80.0% polyester,2,100.0,OK,Artificial,Valid,,S029
+CAM1_20261126_141741_20%rayon_80%polyester.png,20.0% rayon + 80.0% polyester,2,100.0,OK,Artificial,Valid,,S029
+CAM1_20261126_141754_20%rayon_80%polyester.png,20.0% rayon + 80.0% polyester,2,100.0,OK,Artificial,Valid,,S029
+CAM1_20261126_141931_56%cotton_38%polyester_6%spandex.png,56.0% cotton + 38.0% polyester + 6.0% spandex,3,100.0,OK,Mix,Valid,,S052
+CAM1_20261126_141949_56%cotton_38%polyester_6%spandex.png,56.0% cotton + 38.0% polyester + 6.0% spandex,3,100.0,OK,Mix,Valid,,S052
+CAM1_20261126_142006_56%cotton_38%polyester_6%spandex.png,56.0% cotton + 38.0% polyester + 6.0% spandex,3,100.0,OK,Mix,Valid,,S052
+CAM1_20261126_142020_56%cotton_38%polyester_6%spandex.png,56.0% cotton + 38.0% polyester + 6.0% spandex,3,100.0,OK,Mix,Valid,,S052
+CAM1_20261126_142029_56%cotton_38%polyester_6%spandex.png,56.0% cotton + 38.0% polyester + 6.0% spandex,3,100.0,OK,Mix,Valid,,S052
+CAM1_20261126_142201_53%polyester_47%cotton.png,53.0% polyester + 47.0% cotton,2,100.0,OK,Mix,Valid,,S053
+CAM1_20261126_142210_53%polyester_47%cotton.png,53.0% polyester + 47.0% cotton,2,100.0,OK,Mix,Valid,,S053
+CAM1_20261126_142229_53%polyester_47%cotton.png,53.0% polyester + 47.0% cotton,2,100.0,OK,Mix,Valid,,S053
+CAM1_20261126_142239_53%polyester_47%cotton.png,53.0% polyester + 47.0% cotton,2,100.0,OK,Mix,Valid,,S053
+CAM1_20261126_142302_53%polyester_47%cotton.png,53.0% polyester + 47.0% cotton,2,100.0,OK,Mix,Valid,,S053
+CAM1_20261126_143009_97%cotton_3%spandex.png,97.0% cotton + 3.0% spandex,2,100.0,OK,Mix,Valid,,S054
+CAM1_20261126_143034_97%cotton_3%spandex.png,97.0% cotton + 3.0% spandex,2,100.0,OK,Mix,Valid,,S054
+CAM1_20261126_143110_97%cotton_3%spandex.png,97.0% cotton + 3.0% spandex,2,100.0,OK,Mix,Valid,,S054
+CAM1_20261126_143131_97%cotton_3%spandex.png,97.0% cotton + 3.0% spandex,2,100.0,OK,Mix,Valid,,S054
+CAM1_20261126_143140_97%cotton_3%spandex.png,97.0% cotton + 3.0% spandex,2,100.0,OK,Mix,Valid,,S054
+CAM1_20261126_143212_95%cotton_5%spandex.png,95.0% cotton + 5.0% spandex,2,100.0,OK,Mix,Valid,,S063
+CAM1_20261126_143226_95%cotton_5%spandex.png,95.0% cotton + 5.0% spandex,2,100.0,OK,Mix,Valid,,S063
+CAM1_20261126_143240_95%cotton_5%spandex.png,95.0% cotton + 5.0% spandex,2,100.0,OK,Mix,Valid,,S063
+CAM1_20261126_143257_95%cotton_5%spandex.png,95.0% cotton + 5.0% spandex,2,100.0,OK,Mix,Valid,,S063
+CAM1_20261126_143308_95%cotton_5%spandex.png,95.0% cotton + 5.0% spandex,2,100.0,OK,Mix,Valid,,S063
+CAM1_20261126_143353_67%cotton_33%polyester.png,67.0% cotton + 33.0% polyester,2,100.0,OK,Mix,Valid,,S055
+CAM1_20261126_143404_67%cotton_33%polyester.png,67.0% cotton + 33.0% polyester,2,100.0,OK,Mix,Valid,,S055
+CAM1_20261126_143417_67%cotton_33%polyester.png,67.0% cotton + 33.0% polyester,2,100.0,OK,Mix,Valid,,S055
+CAM1_20261126_143427_67%cotton_33%polyester.png,67.0% cotton + 33.0% polyester,2,100.0,OK,Mix,Valid,,S055
+CAM1_20261126_143441_67%cotton_33%polyester.png,67.0% cotton + 33.0% polyester,2,100.0,OK,Mix,Valid,,S055
+CAM1_20261126_143539_60%cotton_40%polyester.png,60.0% cotton + 40.0% polyester,2,100.0,OK,Mix,Valid,,S064
+CAM1_20261126_143552_60%cotton_40%polyester.png,60.0% cotton + 40.0% polyester,2,100.0,OK,Mix,Valid,,S064
+CAM1_20261126_143613_60%cotton_40%polyester.png,60.0% cotton + 40.0% polyester,2,100.0,OK,Mix,Valid,,S064
+CAM1_20261126_143621_60%cotton_40%polyester.png,60.0% cotton + 40.0% polyester,2,100.0,OK,Mix,Valid,,S064
+CAM1_20261126_143631_60%cotton_40%polyester.png,60.0% cotton + 40.0% polyester,2,100.0,OK,Mix,Valid,,S064
+CAM1_20261126_143756_52%cotton_43%polyester_5%spandex.png,52.0% cotton + 43.0% polyester + 5.0% spandex,3,100.0,OK,Mix,Valid,,S056
+CAM1_20261126_143814_52%cotton_43%polyester_5%spandex.png,52.0% cotton + 43.0% polyester + 5.0% spandex,3,100.0,OK,Mix,Valid,,S056
+CAM1_20261126_143829_52%cotton_43%polyester_5%spandex.png,52.0% cotton + 43.0% polyester + 5.0% spandex,3,100.0,OK,Mix,Valid,,S056
+CAM1_20261126_143842_52%cotton_43%polyester_5%spandex.png,52.0% cotton + 43.0% polyester + 5.0% spandex,3,100.0,OK,Mix,Valid,,S056
+CAM1_20261126_143856_52%cotton_43%polyester_5%spandex.png,52.0% cotton + 43.0% polyester + 5.0% spandex,3,100.0,OK,Mix,Valid,,S056
+CAM1_20261126_144000_80%cotton_20%rayon.png,80.0% cotton + 20.0% rayon,2,100.0,OK,Mix,Valid,,S057
+CAM1_20261126_144030_80%cotton_20%rayon.png,80.0% cotton + 20.0% rayon,2,100.0,OK,Mix,Valid,,S057
+CAM1_20261126_144043_80%cotton_20%rayon.png,80.0% cotton + 20.0% rayon,2,100.0,OK,Mix,Valid,,S057
+CAM1_20261126_144055_80%cotton_20%rayon.png,80.0% cotton + 20.0% rayon,2,100.0,OK,Mix,Valid,,S057
+CAM1_20261126_144106_80%cotton_20%rayon.png,80.0% cotton + 20.0% rayon,2,100.0,OK,Mix,Valid,,S057
+CAM1_20261126_144459_95%cotton_5%spandex.png,95.0% cotton + 5.0% spandex,2,100.0,OK,Mix,Valid,,S058
+CAM1_20261126_144512_95%cotton_5%spandex.png,95.0% cotton + 5.0% spandex,2,100.0,OK,Mix,Valid,,S058
+CAM1_20261126_144522_95%cotton_5%spandex.png,95.0% cotton + 5.0% spandex,2,100.0,OK,Mix,Valid,,S058
+CAM1_20261126_144544_95%cotton_5%spandex.png,95.0% cotton + 5.0% spandex,2,100.0,OK,Mix,Valid,,S058
+CAM1_20261126_144553_95%cotton_5%spandex.png,95.0% cotton + 5.0% spandex,2,100.0,OK,Mix,Valid,,S058
+CAM1_20261126_145025_93%polyester_7%spandex.png,93.0% polyester + 7.0% spandex,2,100.0,OK,Artificial,Valid,,S033
+CAM1_20261126_145040_93%polyester_7%spandex.png,93.0% polyester + 7.0% spandex,2,100.0,OK,Artificial,Valid,,S033
+CAM1_20261126_145049_93%polyester_7%spandex.png,93.0% polyester + 7.0% spandex,2,100.0,OK,Artificial,Valid,,S033
+CAM1_20261126_145111_93%polyester_7%spandex.png,93.0% polyester + 7.0% spandex,2,100.0,OK,Artificial,Valid,,S033
+CAM1_20261126_145118_93%polyester_7%spandex.png,93.0% polyester + 7.0% spandex,2,100.0,OK,Artificial,Valid,,S033
+CAM2_20260923_161143_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S036
+CAM2_20260923_161933_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S036
+CAM2_20260923_162155_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S036
+CAM2_20260923_162258_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S036
+CAM2_20260923_162354_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S036
+CAM2_20260923_161416_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S035
+CAM2_20260923_161629_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S035
+CAM2_20260923_161722_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S035
+CAM2_20260923_161757_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S035
+CAM2_20260923_161844_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S035
+CAM2_20260923_162505_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S037
+CAM2_20260923_162548_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S037
+CAM2_20260923_162627_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S037
+CAM2_20260923_162658_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S037
+CAM2_20260923_162723_100%polyester.png,100.0% polyester,1,100.0,OK,Artificial,Valid,,S037
+CAM2_20260923_162829_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S015
+CAM2_20260923_162933_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S015
+CAM2_20260923_162959_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S015
+CAM2_20260923_163027_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S015
+CAM2_20260923_163050_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S015
+CAM2_20260923_163146_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S016
+CAM2_20260923_163214_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S016
+CAM2_20260923_163244_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S016
+CAM2_20260923_163309_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S016
+CAM2_20260923_163408_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S016
+CAM2_20260923_163502_71%cotton_29%polyester.png,71.0% cotton + 29.0% polyester,2,100.0,OK,Mix,Valid,,S060
+CAM2_20260923_163631_71%cotton_29%polyester.png,71.0% cotton + 29.0% polyester,2,100.0,OK,Mix,Valid,,S060
+CAM2_20260923_163707_71%cotton_29%polyester.png,71.0% cotton + 29.0% polyester,2,100.0,OK,Mix,Valid,,S060
+CAM2_20260923_163725_71%cotton_29%polyester.png,71.0% cotton + 29.0% polyester,2,100.0,OK,Mix,Valid,,S060
+CAM2_20260923_163829_71%cotton_29%polyester.png,71.0% cotton + 29.0% polyester,2,100.0,OK,Mix,Valid,,S060
+CAM2_20260923_164125_95%rayon_5%spandex.png,95.0% rayon + 5.0% spandex,2,100.0,OK,Artificial,Valid,,S038
+CAM2_20260923_164215_95%rayon_5%spandex.png,95.0% rayon + 5.0% spandex,2,100.0,OK,Artificial,Valid,,S038
+CAM2_20260923_164255_95%rayon_5%spandex.png,95.0% rayon + 5.0% spandex,2,100.0,OK,Artificial,Valid,,S038
+CAM2_20260923_164324_95%rayon_5%spandex.png,95.0% rayon + 5.0% spandex,2,100.0,OK,Artificial,Valid,,S038
+CAM2_20260923_164402_95%rayon_5%spandex.png,95.0% rayon + 5.0% spandex,2,100.0,OK,Artificial,Valid,,S038
+CAM2_20260923_164451_70%rayon_30%polyester.png,70.0% rayon + 30.0% polyester,2,100.0,OK,Artificial,Valid,,S039
+CAM2_20260923_164533_70%rayon_30%polyester.png,70.0% rayon + 30.0% polyester,2,100.0,OK,Artificial,Valid,,S039
+CAM2_20260923_164603_70%rayon_30%polyester.png,70.0% rayon + 30.0% polyester,2,100.0,OK,Artificial,Valid,,S039
+CAM2_20260923_164716_70%rayon_30%polyester.png,70.0% rayon + 30.0% polyester,2,100.0,OK,Artificial,Valid,,S039
+CAM2_20260923_164746_70%rayon_30%polyester.png,70.0% rayon + 30.0% polyester,2,100.0,OK,Artificial,Valid,,S039
+CAM2_20260923_164906_denim.png,,0,0.0,Check,Mix,Valid,,S061
+CAM2_20260923_164929_denim.png,,0,0.0,Check,Mix,Valid,,S061
+CAM2_20260923_164951_denim.png,,0,0.0,Check,Mix,Valid,,S061
+CAM2_20260923_165017_denim.png,,0,0.0,Check,Mix,Valid,,S061
+CAM2_20260923_165037_denim.png,,0,0.0,Check,Mix,Valid,,S061

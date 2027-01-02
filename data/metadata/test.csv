@@ -1,0 +1,56 @@
+﻿filename,composition,fiber_count,total_percentage,percentage_status,class,image_status,unknown_fibers,sample_id
+CAM1_20260924_171001_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S001
+CAM1_20260924_171120_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S001
+CAM1_20260924_171351_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S001
+CAM1_20260924_171506_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S001
+CAM1_20260924_171635_100%cotton.png,100.0% cotton,1,100.0,OK,Natural,Valid,,S001
+CAM1_20260924_171900_denim.png,,0,0.0,Check,Mix,Valid,,S041
+CAM1_20260924_171925_denim.png,,0,0.0,Check,Mix,Valid,,S041
+CAM1_20260924_172059_denim.png,,0,0.0,Check,Mix,Valid,,S041
+CAM1_20260924_173858_denim.png,,0,0.0,Check,Mix,Valid,,S041
+CAM1_20260924_173932_denim.png,,0,0.0,Check,Mix,Valid,,S041
+CAM1_20260924_174109_denim.png,,0,0.0,Check,Mix,Valid,,S041
+CAM1_20260924_174145_denim.png,,0,0.0,Check,Mix,Valid,,S041
+CAM1_20260924_174227_denim.png,,0,0.0,Check,Mix,Valid,,S041
+CAM1_20260924_173438_75%rayon_25%nylon.png,75.0% rayon + 25.0% nylon,2,100.0,OK,Artificial,Valid,,S062
+CAM1_20260924_173608_75%rayon_25%nylon.png,75.0% rayon + 25.0% nylon,2,100.0,OK,Artificial,Valid,,S062
+CAM1_20260924_173803_75%rayon_25%nylon.png,75.0% rayon + 25.0% nylon,2,100.0,OK,Artificial,Valid,,S062
+CAM1_20261026_103513_80%cotton_20%IscraS.png,80.0% cotton + 20.0% iscras,2,100.0,OK,Natural,Valid,,S002
+CAM1_20261026_103631_80%cotton_20%IscraS.png,80.0% cotton + 20.0% iscras,2,100.0,OK,Natural,Valid,,S002
+CAM1_20261026_103721_80%cotton_20%IscraS.png,80.0% cotton + 20.0% iscras,2,100.0,OK,Natural,Valid,,S002
+CAM1_20261026_103822_80%cotton_20%IscraS.png,80.0% cotton + 20.0% iscras,2,100.0,OK,Natural,Valid,,S002
+CAM1_20261026_103918_80%cotton_20%IscraS.png,80.0% cotton + 20.0% iscras,2,100.0,OK,Natural,Valid,,S002
+CAM1_20261026_104606_78%polyester_16%rayon_6%polyurethane.png,78.0% polyester + 16.0% rayon + 6.0% polyurethane,3,100.0,OK,Artificial,Valid,,S020
+CAM1_20261026_104718_78%polyester_16%rayon_6%polyurethane.png,78.0% polyester + 16.0% rayon + 6.0% polyurethane,3,100.0,OK,Artificial,Valid,,S020
+CAM1_20261026_104752_78%polyester_16%rayon_6%polyurethane.png,78.0% polyester + 16.0% rayon + 6.0% polyurethane,3,100.0,OK,Artificial,Valid,,S020
+CAM1_20261026_104847_78%polyester_16%rayon_6%polyurethane.png,78.0% polyester + 16.0% rayon + 6.0% polyurethane,3,100.0,OK,Artificial,Valid,,S020
+CAM1_20261026_104936_78%polyester_16%rayon_6%polyurethane.png,78.0% polyester + 16.0% rayon + 6.0% polyurethane,3,100.0,OK,Artificial,Valid,,S020
+CAM1_20261026_105035_78%polyester_16%rayon_6%polyurethane.png,78.0% polyester + 16.0% rayon + 6.0% polyurethane,3,100.0,OK,Artificial,Valid,,S020
+CAM1_20261116_151025_100%wool.png,100.0% wool,1,100.0,OK,Natural,Valid,,S004
+CAM1_20261116_151150_100%wool.png,100.0% wool,1,100.0,OK,Natural,Valid,,S004
+CAM1_20261116_151221_100%wool.png,100.0% wool,1,100.0,OK,Natural,Valid,,S004
+CAM1_20261116_151308_100%wool.png,100.0% wool,1,100.0,OK,Natural,Valid,,S004
+CAM1_20261116_151335_100%wool.png,100.0% wool,1,100.0,OK,Natural,Valid,,S004
+CAM1_20261116_162457_denim.png,,0,0.0,Check,Mix,Valid,,S048
+CAM1_20261116_162530_denim.png,,0,0.0,Check,Mix,Valid,,S048
+CAM1_20261116_162608_denim.png,,0,0.0,Check,Mix,Valid,,S048
+CAM1_20261116_162627_denim.png,,0,0.0,Check,Mix,Valid,,S048
+CAM1_20261116_162657_denim.png,,0,0.0,Check,Mix,Valid,,S048
+CAM1_20261116_162956_denim.png,,0,0.0,Check,Mix,Valid,,S048
+CAM1_20261116_163036_denim.png,,0,0.0,Check,Mix,Valid,,S048
+CAM1_20261116_163104_denim.png,,0,0.0,Check,Mix,Valid,,S048
+CAM1_20261116_163126_denim.png,,0,0.0,Check,Mix,Valid,,S048
+CAM1_20261116_164955_47%polyester_25%modal_22%cotton_6%elastane.png,47.0% polyester + 25.0% modal + 22.0% cotton + 6.0% elastane,4,100.0,OK,Mix,Valid,,S050
+CAM1_20261116_165015_47%polyester_25%modal_22%cotton_6%elastane.png,47.0% polyester + 25.0% modal + 22.0% cotton + 6.0% elastane,4,100.0,OK,Mix,Valid,,S050
+CAM1_20261116_165056_47%polyester_25%modal_22%cotton_6%elastane.png,47.0% polyester + 25.0% modal + 22.0% cotton + 6.0% elastane,4,100.0,OK,Mix,Valid,,S050
+CAM1_20261116_165149_47%polyester_25%modal_22%cotton_6%elastane.png,47.0% polyester + 25.0% modal + 22.0% cotton + 6.0% elastane,4,100.0,OK,Mix,Valid,,S050
+CAM1_20261126_144202_92%polyester_8%spandex.png,92.0% polyester + 8.0% spandex,2,100.0,OK,Artificial,Valid,,S030
+CAM1_20261126_144212_92%polyester_8%spandex.png,92.0% polyester + 8.0% spandex,2,100.0,OK,Artificial,Valid,,S030
+CAM1_20261126_144218_92%polyester_8%spandex.png,92.0% polyester + 8.0% spandex,2,100.0,OK,Artificial,Valid,,S030
+CAM1_20261126_144227_92%polyester_8%spandex.png,92.0% polyester + 8.0% spandex,2,100.0,OK,Artificial,Valid,,S030
+CAM1_20261126_144242_92%polyester_8%spandex.png,92.0% polyester + 8.0% spandex,2,100.0,OK,Artificial,Valid,,S030
+CAM1_20261126_144842_65%polyester_35%nylon.png,65.0% polyester + 35.0% nylon,2,100.0,OK,Artificial,Valid,,S032
+CAM1_20261126_144853_65%polyester_35%nylon.png,65.0% polyester + 35.0% nylon,2,100.0,OK,Artificial,Valid,,S032
+CAM1_20261126_144908_65%polyester_35%nylon.png,65.0% polyester + 35.0% nylon,2,100.0,OK,Artificial,Valid,,S032
+CAM1_20261126_144914_65%polyester_35%nylon.png,65.0% polyester + 35.0% nylon,2,100.0,OK,Artificial,Valid,,S032
+CAM1_20261126_144922_65%polyester_35%nylon.png,65.0% polyester + 35.0% nylon,2,100.0,OK,Artificial,Valid,,S032
